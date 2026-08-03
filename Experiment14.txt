@@ -1,0 +1,13 @@
+Experiment 14: GitHub Collaboration using Fork and Pull Request Workflow
+
+Aim:
+To understand and implement the GitHub Fork and Pull Request workflow.
+
+Steps performed:
+1. Forked the original GitHub repository.
+2. Cloned the forked repository to the local computer.
+3. Created a new branch named experiment-14.
+4. Added this experiment file.
+5. Committed the changes.
+6. Pushed the branch to the forked repository.
+7. Created a Pull Request to the original repository.
